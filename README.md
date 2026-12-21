@@ -1,55 +1,20 @@
-# Al Houssaine El Assli
+# Hi, I'm Al Houssaine El Assli 👋
 
-### Full-Stack Software Engineering Student | Data & Artificial Intelligence (MIAGE)
+Software engineer (MIAGE, EMSI 2026) based in Casablanca, Morocco.
+Backend-oriented developer with a SAP BTP / ABAP RAP internship at ONEE,
+and academic work in Java / Spring Boot microservices.
 
-Software engineering student focused on **full-stack development, backend systems, and AI-powered applications**, with academic and industrial project experience in web and mobile development.
+## What I work with
+- **Backend:** Java, Spring Boot, Spring Cloud, Python, Django, REST
+- **SAP:** SAP BTP, ABAP, RAP/CDS, OData v4, Fiori Elements
+- **Frontend & Mobile:** Angular, JavaScript, Android (Java, MVVM)
+- **Data & Cloud:** MySQL, PostgreSQL, Firebase, Git, Docker
 
-Currently enrolled in a **MIAGE engineering program (2023–2026)** and seeking a **Final-Year Internship (PFE)** in software engineering.
+## Featured projects
+- **[Microservices e-commerce platform](link)**: Spring Boot, Spring Cloud, Eureka, API Gateway
+- **[EMSI Smart Presence](link)**: <one line from you, once you tell me what it does>
 
----
+## Certifications
+Oracle Java SE 17 · SAP Backend Developer · Oracle DevOps Professional · McKinsey Forward Program
 
-## Technical Skills
-
-**Languages**  
-- Java, Python, C++, C#, PHP, JavaScript
-
-**Frameworks & Platforms**  
-- Spring Boot, Django, React, ASP.NET Core, Flutter
-
-**Databases**  
-- MySQL, SQL Server, PL/SQL
-
-**DevOps & Code Quality**  
-- Git / GitHub, Docker, SonarQube, JUnit, JaCoCo
-
-**Design & Systems**  
-- UML, Merise, Linux / Unix, Oracle Administration
-
----
-
-## Project Highlights
-
-- **EMSI Smart Presence** — Native Android app (Java) for academic attendance management  
-- **AI Multi-Feature Mobile App (Flutter)** — Voice assistant, image classification, document chat (RAG), and stock price prediction  
-- **Centralized E-Commerce Platform** — Spring Boot backend aggregating products from multiple marketplaces with AI-powered recommendations  
-
----
-
-## Experience Snapshot
-
-- Developed **enterprise web applications** with Django  
-- Built **Android and Flutter mobile apps**  
-- Worked across the full lifecycle: analysis, design, implementation, testing
-
----
-
-## Current Focus
-
-- Final-Year Internship (PFE) in **Backend or Full-Stack Software Engineering**  
-- Strong interest in **AI integration, data-driven systems, and software quality**
-
----
-
-## Links
-
-- **LinkedIn:** https://www.linkedin.com/in/al-houssaine-el-assli-48584023b/
+📫 [LinkedIn](https://www.linkedin.com/in/al-houssaine-el-assli) · alhoussaineelassli@gmail.com
